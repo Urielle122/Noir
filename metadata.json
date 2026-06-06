@@ -1,0 +1,6 @@
+{
+  "name": "Noir Atelier",
+  "description": "Premium Afrofuturist Men's Fashion Editorial & Curated Collections",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
